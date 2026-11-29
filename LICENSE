@@ -1,0 +1,134 @@
+FoxLink 用户许可协议 / FoxLink End User License Agreement
+Version 1.0 — 适用于 FoxLink v4.2 及后续版本
+
+版权所有 (C) 2026 Wulv。保留所有权利。
+Copyright (C) 2026 Wulv. All rights reserved.
+
+本协议是您（个人或单一法人实体，下称“被许可方”）与著作权人之间就 FoxLink
+软件（下称“本软件”）二进制发行物达成的法律协议。下载、安装或运行本软件，
+即表示您接受本协议全部条款。如不接受，请立即删除本软件及其全部副本。
+
+一、定义
+1.1 “本软件”指著作权人发布的 FoxLink 可执行文件及其随附文档。
+1.2 “二进制发行物”指本软件的可执行形式，不含源代码。
+
+二、授权范围
+2.1 著作权人授予被许可方一项非独占、不可转让、可撤销的许可，允许其：
+    (a) 在自有或自控设备上安装并运行本软件，用于个人或商业目的；
+    (b) 为备份目的复制合理数量的副本，副本须完整保留本协议与全部版权声明；
+    (c) 在组织内部为不超过授权范围内的终端部署使用。
+2.2 本软件可无偿用于商业场景，无需另行付费。上述授权不包含任何源代码权利。
+
+三、限制
+被许可方不得，也不得允许第三方：
+    (a) 对本软件进行反向工程、反编译、反汇编，或以其他方式试图获取源代码、
+        内部算法、密钥或未公开的数据结构；
+    (b) 修改、改编本软件，或基于本软件创作衍生作品；
+    (c) 再分发、转售、出租、出借、以本软件提供付费服务，或将其捆绑进其他
+        产品对外发行，除非事先取得著作权人书面许可；
+    (d) 移除、遮蔽或篡改本软件中的版权声明、版本标识或其他权利标识；
+    (e) 绕过、禁用本软件的任何技术限制或授权校验机制；
+    (f) 将本软件用于违反所在地法律法规的活动。
+
+四、源代码
+4.1 本软件以闭源方式分发，著作权人不提供源代码，亦无义务提供。
+4.2 本协议不授予被许可方任何商标权、商号权或标识使用权。
+
+五、第三方组件
+5.1 本软件以单文件形式打包，内含 Python 运行时（CPython），其使用受
+    Python Software Foundation License 约束；该许可证的全文随附于仓库的
+    LICENSES 目录，并在本软件分发时一并提供。
+5.2 上述第三方组件按其原有许可证授权，本协议不改变、不限制其授予的权利。
+5.3 若本协议与第三方组件许可证存在冲突，就该组件而言以第三方许可证为准。
+
+六、免责声明与责任限制
+6.1 本软件按“现状”提供，不附带任何明示或默示的保证，包括但不限于对
+    适销性、特定用途适用性、无缺陷或不侵权的保证。
+6.2 本软件用于网络连接调试，被许可方应自行确认其连接的目标地址、发送的
+    内容及操作后果符合其所在组织与所在地法律法规的要求。因使用本软件建立
+    的连接、传输的数据或造成的任何后果，由被许可方自行承担。
+6.3 在适用法律允许的最大范围内，著作权人不对任何直接、间接、附带、特殊、
+    惩罚性或后果性损害承担责任，包括但不限于数据丢失、业务中断、设备损坏
+    或第三方索赔，无论其基于合同、侵权或其他理论。
+6.4 若适用法律不允许上述全部排除或限制，则著作权人的累计责任上限为被许可
+    方为本软件实际支付的金额（如为零，则为人民币 0 元）。
+
+七、终止
+7.1 被许可方违反本协议任一条款，本协议项下授权自动终止，无需另行通知。
+7.2 终止后，被许可方须立即停止使用并删除本软件及其全部副本。
+7.3 本协议第六条、第九条在终止后继续有效。
+
+八、协议变更
+著作权人可随版本更新修订本协议。新版本发布后继续使用本软件，视为接受修订后
+的条款；已下载的历史版本仍适用其发布时随附的协议。
+
+九、适用法律与争议解决
+9.1 本协议适用中华人民共和国法律（不含港澳台地区法律）。
+9.2 因本协议产生的争议，双方应先行协商；协商不成，提交著作权人所在地有
+    管辖权的人民法院诉讼解决。
+
+十、联系方式
+著作权人：Wulv
+项目主页：https://github.com/PECompact/FoxLink
+如对本协议有疑问，可通过项目主页的 Issues 或仓库所列联系方式沟通。
+
+────────────────────────────────────────────────────────
+
+FoxLink End User License Agreement (English)
+
+Copyright (C) 2026 Wulv. All rights reserved.
+
+This Agreement is a legal contract between you (the "Licensee") and the copyright
+holder concerning the binary distribution of FoxLink (the "Software"). By
+downloading, installing or running the Software you accept all terms below. If you
+do not accept them, delete the Software and all copies immediately.
+
+1. Grant. The copyright holder grants you a non-exclusive, non-transferable,
+   revocable license to (a) install and run the Software on devices you own or
+   control, for personal or commercial purposes; (b) make a reasonable number of
+   backup copies, each retaining this Agreement and all copyright notices; and
+   (c) deploy it within your organization for your own terminals. Commercial use
+   is permitted at no charge. No rights to source code are granted.
+
+2. Restrictions. You may not, and may not permit any third party to: (a) reverse
+   engineer, decompile, disassemble or otherwise attempt to derive the source
+   code, algorithms, keys or internal data structures of the Software; (b) modify
+   or adapt the Software, or create derivative works based on it; (c) redistribute,
+   resell, rent, lend, or offer the Software as a paid service, or bundle it into
+   another product for external distribution, without prior written permission;
+   (d) remove, obscure or alter any copyright, version or proprietary notice;
+   (e) bypass or disable any technical restriction or licensing check; or (f) use
+   the Software in violation of applicable law.
+
+3. Source Code. The Software is distributed in closed-source form. No source code
+   is provided, and none is required to be provided. No trademark or trade name
+   rights are granted.
+
+4. Third-Party Components. The Software is packaged as a single executable that
+   embeds the CPython runtime, which is governed by the Python Software Foundation
+   License. That license text accompanies this Agreement (see the LICENSES
+   directory) and is provided with every distribution. Third-party components
+   remain under their own licenses, which this Agreement does not restrict; in
+   case of conflict, the third-party license prevails for that component.
+
+5. Disclaimer and Limitation of Liability. THE SOFTWARE IS PROVIDED "AS IS",
+   WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. You
+   are solely responsible for ensuring that the endpoints you connect to, the data
+   you transmit and the consequences of your use comply with applicable law and
+   your organization's policies. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE
+   COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+   SPECIAL, PUNITIVE OR CONSEQUENTIAL DAMAGES, INCLUDING LOSS OF DATA, BUSINESS
+   INTERRUPTION, EQUIPMENT DAMAGE OR THIRD-PARTY CLAIMS, HOWEVER ARISING. Where
+   such exclusions are not permitted, total aggregate liability shall not exceed
+   the amount you actually paid for the Software.
+
+6. Termination. Any breach terminates the license granted here automatically.
+   Upon termination you must cease all use and delete the Software and all copies.
+   Sections 5 and 7 survive termination.
+
+7. Governing Law. This Agreement is governed by the laws of the People's Republic
+   of China. Disputes shall first be negotiated in good faith; failing that, they
+   shall be submitted to the competent court at the copyright holder's domicile.
+
+8. Contact. Copyright holder: Wulv. Project: https://github.com/PECompact/FoxLink
